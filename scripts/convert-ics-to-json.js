@@ -43,6 +43,13 @@ const extractFirstUrl = (text) => {
   return match ? match[0] : '';
 };
 
+// Prefer our Meetup event page: other links (e.g. globalgamejam.org) may block bots or have the wrong image.
+const extractMeetupUrl = (text) => {
+  if (!text) return '';
+  const match = text.match(/https:\/\/www\.meetup\.com\/st-louis-game-developers\/events\/\d+/i);
+  return match ? match[0] : '';
+};
+
 const extractMetaImage = (html, key) => {
   const patterns = [
     new RegExp(`<meta[^>]+(?:property|name)=["']${key}["'][^>]*content=["']([^"']+)["'][^>]*>`, 'i'),
@@ -173,7 +180,7 @@ const resolveEventImagePath = async (event) => {
   if (!event || !event.title) return '';
   //if (recurringTitleMatches.some(match => event.title.includes(match))) return '';
 
-  const pageUrl = event.eventUrl || extractFirstUrl(event.description || '');
+  const pageUrl = event.eventUrl || extractMeetupUrl(event.description) || extractFirstUrl(event.description || '');
   if (!pageUrl) return '';
 
   if (pageUrlCache.has(pageUrl)) return pageUrlCache.get(pageUrl);
