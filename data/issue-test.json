@@ -1,70 +1,7 @@
 {
   "nodes": [
     {
-      "body": "{!header} We're very thankful for the wonderful _STLGameDev_ community! We had a great turnout at all of our monthly events: the Social, Game Audio Club, Game Club: Inside, and Gamedev Work Night. We rounded out the month with a huge and inspiring Share & Play! Check out [photos](https://www.instagram.com/p/DgVe5QHHzJT/) on our instagram! We look forward to seeing you all again at our [**_Holiday Party_**](https://www.meetup.com/st-louis-game-developers/events/317248375/) this weekend!"
-    },
-    {
-      "body": "{ 🕹️ Game Jam Releases } _Forge_builder_ participated in the Rochester Institute of Technology Game Dev Club 48 Hour Fall Game Jam with the theme \"Please leave\", submitting the game [Sign To Leave](https://forge-builder.itch.io/sign-to-leave). You are a robot. Your camera follows orders. You can't control your movements directly, you can only follow instructions. Don't get stuck. Please leave!"
-    },
-    {
-      "body": "{ 🕹️ Game Jam Releases } _Lazarus D. Richardson_ participated with _Sheepolution_ and _Shores_ in Ludum Dare to create the game [Troll the King](https://sheepolution.itch.io/troll-the-king)! Robots have replaced everyone’s jobs, so now you have free time… to do a little trolling. The game scored # 1 out of 958 in humor, and won an award for Best Original Game on Newgrounds!"
-    },
-    {
-      "body": "{ 🎮 Game Releases } _Ryan Parnas_ has released the long-anticipated [Zap Blastum](https://store.steampowered.com/app/696850/Zap_Blastum/) on Steam! Zap always dreamed of saving the galaxy, and now it's time! Snap into cover, lock onto targets, and outsmart an army of robots in this fast-paced top-down cover shooter."
-    },
-    {
-      "body": "{ 🧑‍💻 Dev Updates } _James C. Kane_ is making a [unified suite for giving lifelike performances](https://www.linkedin.com/posts/james-c-kane_making-a-unified-suite-for-giving-lifelike-ugcPost-7525620529282797568-NIf3/?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAAW78rAB_1QYad9rTilQfKriV5YEGU5iDQc) as 3D characters. "
-    },
-    {
-      "body": "{ 🧑‍💻 Dev Updates } _J_ showed off [Crown & Banner's new steam capsule art](https://store.steampowered.com/app/4926390/Crown_Banner/). The game is releasing Jan 11, 2027!"
-    },
-    {
-      "body": "{ 🎼 Music Updates } Local video game music duo, [_FatBard_ was interviewed by Now Playing](https://nowplaying.cool/its-your-number-one-job-as-a-composer-to-have-great-taste-from-math-rock-to-dnb-how-fat-bard-became-the-swiss-army-knife-of-modern-video-game-music/): “It’s your number-one job as a composer to have great taste”: From math rock to DnB, how Fat Bard became the Swiss Army knife of modern video game music."
-    },
-    {
-      "body": "{ 🎮 Game Releases } _Weird Mage_ released [Chrono Cards](https://store.steampowered.com/app/4402530/Chrono_Cards/) on Steam! Chrono Cards is a fast-paced, multiplayer competitive card game where you have the power to bend time itself! Build history-spanning decks and construct explosive, timeline-shattering combos. Exploit endless synergies to shape the timeline in your favor and send your opponent back to the stone age."
-    },
-    {
-      "body": "{ 🎮 Game Releases } _Caccoon Games_ released [Enamelist: Tidy Up the Pin Collection](https://store.steampowered.com/app/5303460/Enamelist_Tidy_Up_the_Pin_Collection/) on Steam! Enamelist is a cozy tidy-up simulator where you organize over 2,000 unique enamel pins into themed sets on pin boards. Enjoy beautiful artwork as you place each pin back where it belongs."
-    },
-    {
-      "body": "{ 🕹️ Game Jam Releases } _James C. Kane_ competed in the Meta VR Start Developer Competition 2026 and submitted the game [Guii the Superintelligent Goo](https://www.linkedin.com/posts/james-c-kane_its-a-blob-its-a-game-its-guii-the-ugcPost-7528945473093521411-21yZ/)! The gelatinous genius is here to help – but will greedy middle managers enslave Guii for quarterly earnings? [Play it on Meta Quest 3 here](https://guii.world/)! "
-    },
-    {
-      "body": "{ 🧑‍💻 Dev Updates } _Wes Ehrlichman_ updated [Time to Rogue!](https://apps.apple.com/us/app/time-to-rogue/id6786902468) with improved Boss fights, additional Perk Options, shareable post-run recaps, and a few bug fixes and stability improvements. Free to play! "
-    },
-    {
-      "body": "{ 🧑‍💻 Dev Updates } _Philocypher's_ Steam page is up for their new game, [My Pet Planet](https://store.steampowered.com/app/5594000/My_Pet_Planet/)! A small planet sits in the corner of your screen while strange wisps do rituals on it and turn themselves into grass. Spin it, zoom way in to pet the locals or find a pinball table in the woods, and collect living worlds. Uses about 1% of one CPU core. The game is set to release on Jan 14, 2027!"
-    },
-    {
-      "body": "{ # 📢 Announcements } Join us in celebrating another year of game development in the St. Louis region at our annual [**Holiday Party**](https://www.meetup.com/st-louis-game-developers/events/317248375) this Sunday December 6th! It will be a great time to play games, chat with other devs, make new friends, and find collaborators. Don't miss one of the biggest game dev events of the year!  The party will be at [Archportals](https://archportals.com/), a new LED wall studio that uses Unreal Engine to film movies, music videos, and commercials. Thanks so much to them for allowing us to use their amazing space!"
-    },
-    {
-      "body": "{ 🎮 Game Releases } Mr.Leviathan44 released [SPLAT](https://mrleviathan44.itch.io/splat), a Route 66 survival game where you’re a bug clinging to a speeding car’s windshield. Hang on when the rain starts and the wipers kick in. Available for Windows, macOS, and Linux."
-    },
-    {
-      "body": "{ # 📢 Announcements } [**Global Game Jam**](https://www.meetup.com/st-louis-game-developers/events/317660969/) is almost here once again! We will be jamming in person the weekend of January 29-31 2027 — **SAVE THE DATE!** Planning is underway for our St. Louis site, so stay tuned for more details!"
-    },
-    {
-      "body": "{ 📰 Industry News } _Steam_ announced that it was [canceling the February 2027 Next Fest](https://store.steampowered.com/news/group/4145017/view/696530069632320391) to make improvements for future Next Fests. Much discussion was had on the topic on our discord server. "
-    },
-    {
-      "body": "{ 📰 Industry News } The _Coffee With Butterscotch_ podcast started a very informative series on [How to Succeed on Steam](https://www.youtube.com/playlist?list=PLRvQBJfZIV8E). This topic also came up quite a bit on our discord as devs discussed releasing and marketing their games."
-    },
-    {
-      "body": "{ 📚 Resources } Want to learn C#? Several coding resources were recommended on our discord server to help you out: [FreeCodeCamp](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/), [W3Schools](https://www.w3schools.com/cs/index.php), [LeetCode](https://leetcode.com/), [Advent of Code](https://adventofcode.com/)"
-    },
-    {
-      "body": "{ 📰 Industry News } Nominees for the 2026 Games Awards were [announced](https://www.polygon.com/game-awards-2026-nominees-list-game-of-the-year/)."
-    },
-    {
-      "body": "{ 🧑‍💻 Dev Updates } _Graphite Lab_ has a new game on the horizon, [Lucky Luke: The Lonesome Cowboy Collection](https://atari.com/products/lucky-luke-lonesome-cowboy-collection), a collection of six retro Lucky Luke 2D platformer titles from _Atari_ and published by _Infogrames_. It will be available on multiple platforms. Wishlist it now!"
-    },
-    {
-      "body": "{ 📰 Industry News } Former _id Software_ developers established a worker-owned, independent studio [_Hidden Horses_](https://www.verticalslice.news/former-id-software-developers-establish-worker-owned-independent-studio-hidden-horses/) following massive layoffs from Xbox Game Studios. The studio's debut project, [Danger Pay](https://www.kickstarter.com/projects/hiddenhorses/dangerpay), is billed as a classic arena-based FPS influenced by media like Smash TV and The Running Man. "
-    },
-    {
-      "body": "{ 📰 Industry News } The use of AI in game development continues to be a hot topic on our discord server with the news that [Big Walk used AI](https://www.rockpapershotgun.com/big-walk-developer-house-house-reveal-genai-use-in-final-stretch-of-development-only-revealing-it-now-as-it-has-become-a-matter-of-public-interest) in some minor ways."
+      "body": "{ *Name of Release | https://stlgame.dev/ | https://stlgame.dev/images/photos/photo-6.jpg | Creator Name } short description"
     }
   ],
   "events": [
@@ -88,7 +25,7 @@
     },
     {
       "title": "Game Club: Gato Roboto",
-      "description": "<p>Game Club is like a book club except we pick a game to play each month and then meet up to discuss it with a focus on game design.</p><p>To keep the group budget-friendly, games we play are generally under $15. Each month we randomly select someone in the group to pick a few game options and then we vote on which one to play for the month. You must attend a meeting to be selected, and voting is done on our Discord server.</p><p>Our game for this month is the indie 1-bit mini-metroidvania, <a href=\"https://store.steampowered.com/app/916730/Gato_Roboto/\" target=\"_blank\">Gato Roboto</a>! </p><br>For full details, including the address, and to RSVP see: https://www.meetup.com/st-louis-game-developers/events/317002218",
+      "description": "<p>Game Club is like a book club except we pick a game to play each month and then meet up to discuss it with a focus on game design.</p><p>Our game for this month is the indie 1-bit mini-metroidvania, <a href=\"https://store.steampowered.com/app/916730/Gato_Roboto/\" target=\"_blank\">Gato Roboto</a>! </p><p></p>For full details, including the address, and to RSVP see: <a href=\"https://www.meetup.com/st-louis-game-developers/events/317002218\" target=\"_blank\">https://www.meetup.com/st-louis-game-developers/events/317002218</a>",
       "location": "Sauce on the Side, 701 N New Ballas Rd, Creve Coeur, MO 63141, USA",
       "dateTime": "2026-12-14T18:30:00.000-06:00",
       "endTime": "2026-12-14T20:30:00.000-06:00",
